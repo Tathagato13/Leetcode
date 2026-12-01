@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:51:00.365Z",
+  "updatedAt": "2026-12-01T13:51:06.760Z",
   "problems": [
     {
       "frontendId": "176",
@@ -144,6 +144,26 @@
           "path": "1873-calculate-special-bonus/1873-calculate-special-bonus.sql",
           "sha": "0943ef6d416b9e5fc7c7e3c3ace09a0034034581",
           "lastSyncedAt": "2026-12-01T13:50:26.173Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1965",
+      "title": "Employees With Missing Information",
+      "slug": "employees-with-missing-information",
+      "problemName": "1965-employees-with-missing-information",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employees-with-missing-information/",
+      "folderPath": "1965-employees-with-missing-information/",
+      "readmePath": "1965-employees-with-missing-information/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1965-employees-with-missing-information.sql",
+          "path": "1965-employees-with-missing-information/1965-employees-with-missing-information.sql",
+          "sha": "c056d446216871e54937fa402aa785d5f60bcbcc",
+          "lastSyncedAt": "2026-12-01T13:51:06.760Z"
         }
       ]
     }
