@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:54:20.772Z",
+  "updatedAt": "2026-12-01T13:54:28.165Z",
   "problems": [
     {
       "frontendId": "15",
@@ -144,6 +144,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "b89c7aaa089f6343a8bebf4b87153b5ee22ec779",
           "lastSyncedAt": "2026-12-01T13:50:05.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "0238-product-of-array-except-self/",
+      "readmePath": "0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0238-product-of-array-except-self.cpp",
+          "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.cpp",
+          "sha": "591c55deb9e7c9e45059122fd3a391d80ad25046",
+          "lastSyncedAt": "2026-12-01T13:54:28.165Z"
         }
       ]
     },
