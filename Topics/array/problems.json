@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:35:52.437Z",
+  "updatedAt": "2026-12-01T14:36:07.395Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0121-best-time-to-buy-and-sell-stock.cpp",
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
           "sha": "96017f46ba2deea6e30b2b358624d4524cc624d4",
-          "lastSyncedAt": "2026-12-01T14:02:39.617Z"
+          "lastSyncedAt": "2026-12-01T14:36:07.395Z"
         }
       ]
     },
