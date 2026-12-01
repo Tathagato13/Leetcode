@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T13:55:42.260Z",
+  "updatedAt": "2026-12-01T13:56:39.387Z",
   "problems": [
     {
       "frontendId": "136",
@@ -44,6 +44,26 @@
           "path": "0137-single-number-ii/0137-single-number-ii.cpp",
           "sha": "cd53c6fbe481627cfe1b925d95c93e533c771823",
           "lastSyncedAt": "2026-12-01T13:55:32.024Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
+          "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.cpp",
+          "sha": "8e703ce55aaa55b0f282755ee9a867671f44fec2",
+          "lastSyncedAt": "2026-12-01T13:56:39.387Z"
         }
       ]
     }
