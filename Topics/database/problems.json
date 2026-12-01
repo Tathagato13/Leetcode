@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:52:55.734Z",
+  "updatedAt": "2026-12-01T13:53:02.134Z",
   "problems": [
     {
       "frontendId": "175",
@@ -224,6 +224,26 @@
           "path": "0586-customer-placing-the-largest-number-of-orders/0586-customer-placing-the-largest-number-of-orders.sql",
           "sha": "0d78c69bfc2ef6c8be0133f9ea210c5911490283",
           "lastSyncedAt": "2026-12-01T13:52:55.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "0595-big-countries/",
+      "readmePath": "0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "0595-big-countries/0595-big-countries.sql",
+          "sha": "585516c2a9e9c97ca2569849994d80c81c4486a3",
+          "lastSyncedAt": "2026-12-01T13:53:02.134Z"
         }
       ]
     },
