@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:58:50.395Z",
+  "updatedAt": "2026-12-01T13:58:54.200Z",
   "problems": [
     {
       "frontendId": "175",
@@ -503,7 +503,7 @@
           "filename": "1873-calculate-special-bonus.sql",
           "path": "1873-calculate-special-bonus/1873-calculate-special-bonus.sql",
           "sha": "0943ef6d416b9e5fc7c7e3c3ace09a0034034581",
-          "lastSyncedAt": "2026-12-01T13:50:26.173Z"
+          "lastSyncedAt": "2026-12-01T13:58:54.200Z"
         }
       ]
     },
