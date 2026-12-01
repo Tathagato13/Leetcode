@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T13:55:32.024Z",
+  "updatedAt": "2026-12-01T13:55:42.260Z",
   "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "0136-single-number/",
+      "readmePath": "0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0136-single-number.cpp",
+          "path": "0136-single-number/0136-single-number.cpp",
+          "sha": "6cd69417b1bb11514817cb7073eca6ab4886b080",
+          "lastSyncedAt": "2026-12-01T13:55:42.260Z"
+        }
+      ]
+    },
     {
       "frontendId": "137",
       "title": "Single Number II",
