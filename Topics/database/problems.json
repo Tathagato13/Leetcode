@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:50:46.594Z",
+  "updatedAt": "2026-12-01T13:50:54.855Z",
   "problems": [
     {
       "frontendId": "176",
@@ -24,6 +24,26 @@
           "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "5f2d8fb0bcbf88852bfb12aacaac4a6a5e76daae",
           "lastSyncedAt": "2026-12-01T13:50:17.384Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1683",
+      "title": "Invalid Tweets",
+      "slug": "invalid-tweets",
+      "problemName": "1683-invalid-tweets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invalid-tweets/",
+      "folderPath": "1683-invalid-tweets/",
+      "readmePath": "1683-invalid-tweets/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1683-invalid-tweets.sql",
+          "path": "1683-invalid-tweets/1683-invalid-tweets.sql",
+          "sha": "aa726505c443d1a49d68de874e6ac43e131cbac9",
+          "lastSyncedAt": "2026-12-01T13:50:54.855Z"
         }
       ]
     },
