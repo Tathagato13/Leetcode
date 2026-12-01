@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T14:37:21.792Z",
+  "updatedAt": "2026-12-01T16:50:46.011Z",
   "problems": [
     {
       "frontendId": "238",
@@ -24,6 +24,26 @@
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.cpp",
           "sha": "591c55deb9e7c9e45059122fd3a391d80ad25046",
           "lastSyncedAt": "2026-12-01T14:35:46.042Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "0560-subarray-sum-equals-k/",
+      "readmePath": "0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0560-subarray-sum-equals-k.cpp",
+          "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
+          "sha": "ded520cde48bcc44d0de924bfa09842edbbf0887",
+          "lastSyncedAt": "2026-12-01T16:50:46.011Z"
         }
       ]
     },
