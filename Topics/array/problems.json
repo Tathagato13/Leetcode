@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:53:18.755Z",
+  "updatedAt": "2026-12-01T13:54:01.383Z",
   "problems": [
     {
       "frontendId": "15",
@@ -124,6 +124,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "b89c7aaa089f6343a8bebf4b87153b5ee22ec779",
           "lastSyncedAt": "2026-12-01T13:50:05.925Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "0540-single-element-in-a-sorted-array/",
+      "readmePath": "0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0540-single-element-in-a-sorted-array.cpp",
+          "path": "0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.cpp",
+          "sha": "0d34150dbeee75abc28d6d7d905caf46b62aa864",
+          "lastSyncedAt": "2026-12-01T13:54:01.383Z"
         }
       ]
     }
