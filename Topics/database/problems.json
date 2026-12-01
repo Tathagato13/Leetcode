@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:51:06.760Z",
+  "updatedAt": "2026-12-01T13:51:13.034Z",
   "problems": [
     {
       "frontendId": "176",
@@ -164,6 +164,26 @@
           "path": "1965-employees-with-missing-information/1965-employees-with-missing-information.sql",
           "sha": "c056d446216871e54937fa402aa785d5f60bcbcc",
           "lastSyncedAt": "2026-12-01T13:51:06.760Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1978",
+      "title": "Employees Whose Manager Left the Company",
+      "slug": "employees-whose-manager-left-the-company",
+      "problemName": "1978-employees-whose-manager-left-the-company",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employees-whose-manager-left-the-company/",
+      "folderPath": "1978-employees-whose-manager-left-the-company/",
+      "readmePath": "1978-employees-whose-manager-left-the-company/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1978-employees-whose-manager-left-the-company.sql",
+          "path": "1978-employees-whose-manager-left-the-company/1978-employees-whose-manager-left-the-company.sql",
+          "sha": "f9610b76e4b24ed5e7b2b812488b9ef1d9931332",
+          "lastSyncedAt": "2026-12-01T13:51:13.034Z"
         }
       ]
     }
