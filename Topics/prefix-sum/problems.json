@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T14:04:15.689Z",
+  "updatedAt": "2026-12-01T14:35:46.042Z",
   "problems": [
     {
       "frontendId": "238",
@@ -23,7 +23,7 @@
           "filename": "0238-product-of-array-except-self.cpp",
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.cpp",
           "sha": "591c55deb9e7c9e45059122fd3a391d80ad25046",
-          "lastSyncedAt": "2026-12-01T14:01:55.971Z"
+          "lastSyncedAt": "2026-12-01T14:35:46.042Z"
         }
       ]
     },
