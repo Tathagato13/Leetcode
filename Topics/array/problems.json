@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:35:28.375Z",
+  "updatedAt": "2026-12-01T14:35:33.178Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0852-peak-index-in-a-mountain-array.cpp",
           "path": "0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp",
           "sha": "2a11652f177fe4f8503e39d334a3815e28830437",
-          "lastSyncedAt": "2026-12-01T14:01:24.385Z"
+          "lastSyncedAt": "2026-12-01T14:35:33.178Z"
         }
       ]
     },
