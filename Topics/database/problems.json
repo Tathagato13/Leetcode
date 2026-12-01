@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:52:28.124Z",
+  "updatedAt": "2026-12-01T13:52:34.734Z",
   "problems": [
     {
       "frontendId": "175",
@@ -144,6 +144,26 @@
           "path": "0197-rising-temperature/0197-rising-temperature.sql",
           "sha": "f8cc40bac9341c7f0d3b95cb78d5733df5e22d4e",
           "lastSyncedAt": "2026-12-01T13:52:28.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "511",
+      "title": "Game Play Analysis I",
+      "slug": "game-play-analysis-i",
+      "problemName": "0511-game-play-analysis-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/game-play-analysis-i/",
+      "folderPath": "0511-game-play-analysis-i/",
+      "readmePath": "0511-game-play-analysis-i/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0511-game-play-analysis-i.sql",
+          "path": "0511-game-play-analysis-i/0511-game-play-analysis-i.sql",
+          "sha": "1473f15afd6e6b845330067d607327f455c16afc",
+          "lastSyncedAt": "2026-12-01T13:52:34.734Z"
         }
       ]
     },
