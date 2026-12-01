@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:36:16.071Z",
+  "updatedAt": "2026-12-01T16:50:46.011Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "b89c7aaa089f6343a8bebf4b87153b5ee22ec779",
           "lastSyncedAt": "2026-12-01T14:33:39.095Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "0560-subarray-sum-equals-k/",
+      "readmePath": "0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0560-subarray-sum-equals-k.cpp",
+          "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp",
+          "sha": "ded520cde48bcc44d0de924bfa09842edbbf0887",
+          "lastSyncedAt": "2026-12-01T16:50:46.011Z"
         }
       ]
     }
