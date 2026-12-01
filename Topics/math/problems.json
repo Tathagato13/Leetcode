@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:36:00.610Z",
+  "updatedAt": "2026-12-01T14:36:40.953Z",
   "problems": [
     {
       "frontendId": "50",
@@ -43,7 +43,7 @@
           "filename": "0069-sqrtx.cpp",
           "path": "0069-sqrtx/0069-sqrtx.cpp",
           "sha": "8954e571464c1ec1a392daf8d787ec0f54b47fdc",
-          "lastSyncedAt": "2026-12-01T14:03:25.061Z"
+          "lastSyncedAt": "2026-12-01T14:36:40.953Z"
         }
       ]
     },
