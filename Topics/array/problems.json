@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:35:33.178Z",
+  "updatedAt": "2026-12-01T14:35:41.480Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0033-search-in-rotated-sorted-array.cpp",
           "path": "0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp",
           "sha": "edc284fa97c6d145a3b9934c4c8a344170fe8c93",
-          "lastSyncedAt": "2026-12-01T14:01:42.354Z"
+          "lastSyncedAt": "2026-12-01T14:35:41.480Z"
         }
       ]
     },
