@@ -5,7 +5,7 @@
     "name": "Interactive",
     "tagId": "61059"
   },
-  "updatedAt": "2026-12-01T13:56:02.975Z",
+  "updatedAt": "2026-12-01T14:03:34.338Z",
   "problems": [
     {
       "frontendId": "374",
@@ -23,7 +23,7 @@
           "filename": "0374-guess-number-higher-or-lower.cpp",
           "path": "0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.cpp",
           "sha": "793cf4ed4f187194a6e9d9398fef883b5eaca109",
-          "lastSyncedAt": "2026-12-01T13:56:02.975Z"
+          "lastSyncedAt": "2026-12-01T14:03:34.338Z"
         }
       ]
     }
