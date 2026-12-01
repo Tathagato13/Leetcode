@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T13:49:53.831Z",
+  "updatedAt": "2026-12-01T13:50:05.925Z",
   "problems": [
     {
       "frontendId": "15",
@@ -84,6 +84,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "c031d1a6aa2095acfbe8e459ee293b08d6057c99",
           "lastSyncedAt": "2026-12-01T13:49:31.051Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "0217-contains-duplicate/",
+      "readmePath": "0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0217-contains-duplicate.cpp",
+          "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
+          "sha": "b89c7aaa089f6343a8bebf4b87153b5ee22ec779",
+          "lastSyncedAt": "2026-12-01T13:50:05.925Z"
         }
       ]
     }
