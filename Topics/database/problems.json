@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:59:43.618Z",
+  "updatedAt": "2026-12-01T13:59:48.786Z",
   "problems": [
     {
       "frontendId": "175",
@@ -23,7 +23,7 @@
           "filename": "0175-combine-two-tables.sql",
           "path": "0175-combine-two-tables/0175-combine-two-tables.sql",
           "sha": "f5cd586a07e6fef2b094849161ba7f0004d0ae6e",
-          "lastSyncedAt": "2026-12-01T13:51:58.269Z"
+          "lastSyncedAt": "2026-12-01T13:59:48.786Z"
         }
       ]
     },
