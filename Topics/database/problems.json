@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:52:22.375Z",
+  "updatedAt": "2026-12-01T13:52:28.124Z",
   "problems": [
     {
       "frontendId": "175",
@@ -124,6 +124,26 @@
           "path": "0196-delete-duplicate-emails/0196-delete-duplicate-emails.sql",
           "sha": "a372cbb5a6fde7d00aa851c301736fd0cdb527fa",
           "lastSyncedAt": "2026-12-01T13:52:22.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "197",
+      "title": "Rising Temperature",
+      "slug": "rising-temperature",
+      "problemName": "0197-rising-temperature",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rising-temperature/",
+      "folderPath": "0197-rising-temperature/",
+      "readmePath": "0197-rising-temperature/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0197-rising-temperature.sql",
+          "path": "0197-rising-temperature/0197-rising-temperature.sql",
+          "sha": "f8cc40bac9341c7f0d3b95cb78d5733df5e22d4e",
+          "lastSyncedAt": "2026-12-01T13:52:28.124Z"
         }
       ]
     },
