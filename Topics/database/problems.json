@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:59:33.299Z",
+  "updatedAt": "2026-12-01T13:59:38.535Z",
   "problems": [
     {
       "frontendId": "175",
@@ -303,7 +303,7 @@
           "filename": "0620-not-boring-movies.sql",
           "path": "0620-not-boring-movies/0620-not-boring-movies.sql",
           "sha": "a69c5eb0c8585f4e280b363ea852dbe6686298e9",
-          "lastSyncedAt": "2026-12-01T13:51:44.893Z"
+          "lastSyncedAt": "2026-12-01T13:59:38.535Z"
         }
       ]
     },
