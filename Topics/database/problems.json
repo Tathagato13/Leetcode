@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:59:09.877Z",
+  "updatedAt": "2026-12-01T13:59:13.088Z",
   "problems": [
     {
       "frontendId": "175",
@@ -523,7 +523,7 @@
           "filename": "1965-employees-with-missing-information.sql",
           "path": "1965-employees-with-missing-information/1965-employees-with-missing-information.sql",
           "sha": "c056d446216871e54937fa402aa785d5f60bcbcc",
-          "lastSyncedAt": "2026-12-01T13:51:06.760Z"
+          "lastSyncedAt": "2026-12-01T13:59:13.088Z"
         }
       ]
     },
