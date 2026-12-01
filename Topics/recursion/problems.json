@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T14:02:29.751Z",
+  "updatedAt": "2026-12-01T14:36:00.610Z",
   "problems": [
     {
       "frontendId": "50",
@@ -23,7 +23,7 @@
           "filename": "0050-powx-n.cpp",
           "path": "0050-powx-n/0050-powx-n.cpp",
           "sha": "5f8f4e31a531c026a91e21ca99199de8f99613a9",
-          "lastSyncedAt": "2026-12-01T14:02:29.751Z"
+          "lastSyncedAt": "2026-12-01T14:36:00.610Z"
         }
       ]
     }
