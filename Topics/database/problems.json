@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T13:50:17.384Z",
+  "updatedAt": "2026-12-01T13:50:26.173Z",
   "problems": [
     {
       "frontendId": "176",
@@ -24,6 +24,26 @@
           "path": "0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "5f2d8fb0bcbf88852bfb12aacaac4a6a5e76daae",
           "lastSyncedAt": "2026-12-01T13:50:17.384Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1873",
+      "title": "Calculate Special Bonus",
+      "slug": "calculate-special-bonus",
+      "problemName": "1873-calculate-special-bonus",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/calculate-special-bonus/",
+      "folderPath": "1873-calculate-special-bonus/",
+      "readmePath": "1873-calculate-special-bonus/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1873-calculate-special-bonus.sql",
+          "path": "1873-calculate-special-bonus/1873-calculate-special-bonus.sql",
+          "sha": "0943ef6d416b9e5fc7c7e3c3ace09a0034034581",
+          "lastSyncedAt": "2026-12-01T13:50:26.173Z"
         }
       ]
     }
