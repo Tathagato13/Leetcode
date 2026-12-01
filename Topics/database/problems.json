@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:34:02.111Z",
+  "updatedAt": "2026-12-01T14:34:05.451Z",
   "problems": [
     {
       "frontendId": "175",
@@ -403,7 +403,7 @@
           "filename": "1667-fix-names-in-a-table.sql",
           "path": "1667-fix-names-in-a-table/1667-fix-names-in-a-table.sql",
           "sha": "127e27ba8d72ede1a85a41c18da9f1003a53fede",
-          "lastSyncedAt": "2026-12-01T13:59:09.877Z"
+          "lastSyncedAt": "2026-12-01T14:34:05.451Z"
         }
       ]
     },
