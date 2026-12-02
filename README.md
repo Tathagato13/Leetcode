@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 42 | 14 | 0 |
+| 57 | 42 | 15 | 0 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 1 |
 | 2026-11-29 | 2 |
 | 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
+| 2026-12-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 27 | 48% |
-| Array | 22 | 39% |
+| Database | 27 | 47% |
+| Array | 23 | 40% |
 | Binary Search | 8 | 14% |
+| Hash Table | 6 | 11% |
 | Two Pointers | 6 | 11% |
-| Hash Table | 5 | 9% |
 | Sorting | 5 | 9% |
 | Math | 4 | 7% |
 | Bit Manipulation | 3 | 5% |
 | Matrix | 3 | 5% |
-| Counting | 2 | 4% |
+| Prefix Sum | 3 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -59,12 +59,12 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 4 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
