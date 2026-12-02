@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-02T13:42:50.258Z",
+  "updatedAt": "2026-12-02T13:43:21.260Z",
   "problems": [
     {
       "frontendId": "11",
@@ -103,7 +103,7 @@
           "filename": "0088-merge-sorted-array.cpp",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.cpp",
           "sha": "57f502a1120b5f12c256d4dacfd7be7f4d42da48",
-          "lastSyncedAt": "2026-12-01T14:33:31.558Z"
+          "lastSyncedAt": "2026-12-02T13:43:21.260Z"
         }
       ]
     },
