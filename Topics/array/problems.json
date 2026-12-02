@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T13:42:50.258Z",
+  "updatedAt": "2026-12-02T13:43:00.441Z",
   "problems": [
     {
       "frontendId": "1",
@@ -283,7 +283,7 @@
           "filename": "0169-majority-element.cpp",
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "c031d1a6aa2095acfbe8e459ee293b08d6057c99",
-          "lastSyncedAt": "2026-12-01T14:33:15.051Z"
+          "lastSyncedAt": "2026-12-02T13:43:00.441Z"
         }
       ]
     },
