@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 58 | 42 | 16 | 0 |
+| 59 | 42 | 17 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 21 |
+| 5 days | 5 days | 22 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-07-04 | 3 |
 | 2025-07-06 | 2 |
 | 2025-07-07 | 1 |
 | 2025-07-09 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 1 |
 | 2026-12-01 | 2 |
 | 2026-12-02 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 27 | 47% |
-| Array | 24 | 41% |
-| Binary Search | 8 | 14% |
+| Database | 27 | 46% |
+| Array | 25 | 42% |
+| Binary Search | 9 | 15% |
+| Two Pointers | 7 | 12% |
 | Hash Table | 6 | 10% |
 | Sorting | 6 | 10% |
-| Two Pointers | 6 | 10% |
+| Bit Manipulation | 4 | 7% |
 | Math | 4 | 7% |
-| Bit Manipulation | 3 | 5% |
 | Matrix | 3 | 5% |
 | Prefix Sum | 3 | 5% |
 
@@ -49,21 +49,23 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
-| [Binary Search](Topics/binary-search/) | 8 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Array](Topics/array/) | 25 |
+| [Binary Search](Topics/binary-search/) | 9 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
 | [Database](Topics/database/) | 27 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 6 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 4 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
+| [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 1 |
@@ -71,5 +73,5 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 6 |
 | [String](Topics/string/) | 2 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
