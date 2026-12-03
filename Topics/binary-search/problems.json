@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-02T13:42:37.558Z",
+  "updatedAt": "2026-12-03T13:00:37.417Z",
   "problems": [
     {
       "frontendId": "33",
@@ -64,6 +64,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.cpp",
           "sha": "80bc9fa243e364c4c320f468333592791dc5a720",
           "lastSyncedAt": "2026-12-02T13:42:37.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0287-find-the-duplicate-number.cpp",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp",
+          "sha": "b3400984cff09e94046e1fdcbb8016790ca55a80",
+          "lastSyncedAt": "2026-12-03T13:00:37.417Z"
         }
       ]
     },
