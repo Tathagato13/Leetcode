@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 42 | 19 | 1 |
+| 63 | 42 | 19 | 2 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-01 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 3 |
-| 2026-12-04 | 1 |
+| 2026-12-04 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 28 | 45% |
-| Database | 27 | 44% |
+| Array | 29 | 46% |
+| Database | 27 | 43% |
 | Binary Search | 10 | 16% |
-| Two Pointers | 7 | 11% |
+| Two Pointers | 8 | 13% |
 | Hash Table | 6 | 10% |
 | Sorting | 6 | 10% |
 | Matrix | 5 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 28 |
+| [Array](Topics/array/) | 29 |
 | [Binary Search](Topics/binary-search/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Database](Topics/database/) | 27 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 6 |
@@ -66,6 +66,7 @@ Contains topicwise list of solved problems.
 | [Math](Topics/math/) | 4 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
@@ -76,7 +77,8 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 6 |
+| [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 2 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
