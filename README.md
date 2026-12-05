@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 65 | 44 | 19 | 2 |
+| 66 | 44 | 20 | 2 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-03 | 3 |
 | 2026-12-04 | 2 |
-| 2026-12-05 | 2 |
+| 2026-12-05 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 45% |
-| Database | 27 | 42% |
+| Array | 29 | 44% |
+| Database | 27 | 41% |
 | Binary Search | 10 | 15% |
-| Two Pointers | 9 | 14% |
+| Two Pointers | 10 | 15% |
 | Hash Table | 7 | 11% |
 | Sorting | 7 | 11% |
 | Matrix | 5 | 8% |
+| String | 5 | 8% |
 | Bit Manipulation | 4 | 6% |
 | Math | 4 | 6% |
-| String | 4 | 6% |
 
 ## Topics
 
@@ -78,7 +78,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 4 |
+| [String](Topics/string/) | 5 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 9 |
+| [Two Pointers](Topics/two-pointers/) | 10 |
 <!---LeetHub Summary End-->
