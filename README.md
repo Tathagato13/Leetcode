@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 64 | 43 | 19 | 2 |
+| 65 | 44 | 19 | 2 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-03 | 3 |
 | 2026-12-04 | 2 |
-| 2026-12-05 | 1 |
+| 2026-12-05 | 2 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 29 | 45% |
 | Database | 27 | 42% |
-| Binary Search | 10 | 16% |
+| Binary Search | 10 | 15% |
 | Two Pointers | 9 | 14% |
-| Hash Table | 6 | 9% |
-| Sorting | 6 | 9% |
+| Hash Table | 7 | 11% |
+| Sorting | 7 | 11% |
 | Matrix | 5 | 8% |
 | Bit Manipulation | 4 | 6% |
 | Math | 4 | 6% |
-| Divide and Conquer | 3 | 5% |
+| String | 4 | 6% |
 
 ## Topics
 
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 4 |
@@ -76,9 +76,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 6 |
+| [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
