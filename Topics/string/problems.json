@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:28:55.934Z",
+  "updatedAt": "2026-12-05T14:59:53.741Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "0344-reverse-string/0344-reverse-string.cpp",
           "sha": "193daa50037f61e243d10a37deb955f97b2ee39d",
           "lastSyncedAt": "2026-12-01T14:35:21.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "0443-string-compression/",
+      "readmePath": "0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0443-string-compression.cpp",
+          "path": "0443-string-compression/0443-string-compression.cpp",
+          "sha": "24e3fec077932a414bd5f841af438d7c81cde1a0",
+          "lastSyncedAt": "2026-12-05T14:59:53.741Z"
         }
       ]
     }
