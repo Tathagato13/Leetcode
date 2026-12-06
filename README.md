@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 44 | 20 | 2 |
+| 67 | 44 | 21 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 7 days | 24 |
+| 8 days | 8 days | 25 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-07-09 | 1 |
 | 2025-07-12 | 1 |
 | 2025-10-11 | 17 |
 | 2025-10-12 | 9 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-03 | 3 |
 | 2026-12-04 | 2 |
 | 2026-12-05 | 3 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 44% |
-| Database | 27 | 41% |
+| Array | 29 | 43% |
+| Database | 27 | 40% |
 | Binary Search | 10 | 15% |
 | Two Pointers | 10 | 15% |
-| Hash Table | 7 | 11% |
-| Sorting | 7 | 11% |
-| Matrix | 5 | 8% |
-| String | 5 | 8% |
+| Hash Table | 7 | 10% |
+| Sorting | 7 | 10% |
+| String | 6 | 9% |
+| Matrix | 5 | 7% |
 | Bit Manipulation | 4 | 6% |
 | Math | 4 | 6% |
 
@@ -74,11 +74,11 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 7 |
-| [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 5 |
+| [Stack](Topics/stack/) | 2 |
+| [String](Topics/string/) | 6 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
 <!---LeetHub Summary End-->
