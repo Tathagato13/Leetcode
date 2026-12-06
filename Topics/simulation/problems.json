@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-03T13:50:38.433Z",
+  "updatedAt": "2026-12-06T08:33:51.545Z",
   "problems": [
     {
       "frontendId": "54",
@@ -24,6 +24,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.cpp",
           "sha": "b4c6ec18ab78783f9183731f76d6e54327ce1840",
           "lastSyncedAt": "2026-12-03T13:50:38.433Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1910",
+      "title": "Remove All Occurrences of a Substring",
+      "slug": "remove-all-occurrences-of-a-substring",
+      "problemName": "1910-remove-all-occurrences-of-a-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-all-occurrences-of-a-substring/",
+      "folderPath": "1910-remove-all-occurrences-of-a-substring/",
+      "readmePath": "1910-remove-all-occurrences-of-a-substring/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1910-remove-all-occurrences-of-a-substring.cpp",
+          "path": "1910-remove-all-occurrences-of-a-substring/1910-remove-all-occurrences-of-a-substring.cpp",
+          "sha": "0e013f2ead7f27c9131c957a1f666f435daebfb0",
+          "lastSyncedAt": "2026-12-06T08:33:51.545Z"
         }
       ]
     }
