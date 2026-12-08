@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:37:28.424Z",
+  "updatedAt": "2026-12-08T07:40:58.963Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,26 @@
           "path": "0069-sqrtx/0069-sqrtx.cpp",
           "sha": "8954e571464c1ec1a392daf8d787ec0f54b47fdc",
           "lastSyncedAt": "2026-12-01T14:36:40.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "0509-fibonacci-number/",
+      "readmePath": "0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0509-fibonacci-number.cpp",
+          "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
+          "sha": "2256297c0c949cc0fa76ac60eadf8296f5278fc5",
+          "lastSyncedAt": "2026-12-08T07:40:58.963Z"
         }
       ]
     },
