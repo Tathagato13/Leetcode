@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 70 | 45 | 23 | 2 |
+| 71 | 46 | 23 | 2 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 3 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
-| 2026-12-08 | 1 |
+| 2026-12-08 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 31 | 44% |
-| Database | 27 | 39% |
-| Two Pointers | 11 | 16% |
+| Database | 27 | 38% |
+| Two Pointers | 11 | 15% |
 | Binary Search | 10 | 14% |
 | String | 9 | 13% |
 | Hash Table | 8 | 11% |
 | Sorting | 8 | 11% |
+| Math | 5 | 7% |
 | Matrix | 5 | 7% |
 | Bit Manipulation | 4 | 6% |
-| Math | 4 | 6% |
 
 ## Topics
 
@@ -57,14 +57,15 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Database](Topics/database/) | 27 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
-| [Math](Topics/math/) | 4 |
+| [Math](Topics/math/) | 5 |
 | [Matrix](Topics/matrix/) | 5 |
+| [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
@@ -73,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
-| [Recursion](Topics/recursion/) | 1 |
+| [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 8 |
