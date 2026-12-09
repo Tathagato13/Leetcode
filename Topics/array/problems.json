@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T14:20:10.619Z",
+  "updatedAt": "2026-12-09T14:40:19.724Z",
   "problems": [
     {
       "frontendId": "1",
@@ -604,6 +604,26 @@
           "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
           "sha": "922d1a18394d2931aef79b980dca1320d5f8a354",
           "lastSyncedAt": "2026-12-01T14:37:15.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2064",
+      "title": "Minimized Maximum of Products Distributed to Any Store",
+      "slug": "minimized-maximum-of-products-distributed-to-any-store",
+      "problemName": "2064-minimized-maximum-of-products-distributed-to-any-store",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/",
+      "folderPath": "2064-minimized-maximum-of-products-distributed-to-any-store/",
+      "readmePath": "2064-minimized-maximum-of-products-distributed-to-any-store/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2064-minimized-maximum-of-products-distributed-to-any-store.cpp",
+          "path": "2064-minimized-maximum-of-products-distributed-to-any-store/2064-minimized-maximum-of-products-distributed-to-any-store.cpp",
+          "sha": "a8150a718dbd28fcbda57cdb4682b4451fbc2bd4",
+          "lastSyncedAt": "2026-12-09T14:40:19.724Z"
         }
       ]
     },
