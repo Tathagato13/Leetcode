@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 71 | 46 | 23 | 2 |
+| 72 | 46 | 24 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 10 days | 27 |
+| 11 days | 11 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2025-10-12 | 9 |
 | 2025-10-17 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 2 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 31 | 44% |
+| Array | 32 | 44% |
 | Database | 27 | 38% |
+| Binary Search | 11 | 15% |
 | Two Pointers | 11 | 15% |
-| Binary Search | 10 | 14% |
 | String | 9 | 13% |
 | Hash Table | 8 | 11% |
 | Sorting | 8 | 11% |
@@ -49,8 +49,8 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 31 |
-| [Binary Search](Topics/binary-search/) | 10 |
+| [Array](Topics/array/) | 32 |
+| [Binary Search](Topics/binary-search/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
