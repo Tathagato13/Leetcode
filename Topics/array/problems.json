@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T15:19:56.394Z",
+  "updatedAt": "2026-12-12T15:33:27.646Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "0075-sort-colors/0075-sort-colors.cpp",
           "sha": "51770619cbd1f8db0842a624dac3f7141046cae2",
           "lastSyncedAt": "2026-12-01T14:35:07.791Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "84",
+      "title": "Largest Rectangle in Histogram",
+      "slug": "largest-rectangle-in-histogram",
+      "problemName": "0084-largest-rectangle-in-histogram",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+      "folderPath": "0084-largest-rectangle-in-histogram/",
+      "readmePath": "0084-largest-rectangle-in-histogram/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0084-largest-rectangle-in-histogram.cpp",
+          "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.cpp",
+          "sha": "ebf83c9b815f9d0af6670d2352fc92e2423ab1c4",
+          "lastSyncedAt": "2026-12-12T15:33:27.646Z"
         }
       ]
     },
