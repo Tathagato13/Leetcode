@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:48:51.105Z",
+  "updatedAt": "2026-12-13T14:57:36.526Z",
   "problems": [
     {
       "frontendId": "11",
@@ -264,6 +264,26 @@
           "path": "0443-string-compression/0443-string-compression.cpp",
           "sha": "24e3fec077932a414bd5f841af438d7c81cde1a0",
           "lastSyncedAt": "2026-12-05T14:59:53.741Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "0567-permutation-in-string/",
+      "readmePath": "0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0567-permutation-in-string.cpp",
+          "path": "0567-permutation-in-string/0567-permutation-in-string.cpp",
+          "sha": "b31d9a991c65e8349f4b03a5fb022cc648ee9e25",
+          "lastSyncedAt": "2026-12-13T14:57:36.526Z"
         }
       ]
     }
