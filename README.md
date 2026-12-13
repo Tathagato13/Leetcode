@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 76 | 46 | 27 | 3 |
+| 77 | 46 | 28 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 14 days | 14 days | 31 |
+| 15 days | 15 days | 32 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 2 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 2 |
 | 2026-12-02 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 36 | 47% |
-| Database | 27 | 36% |
-| Two Pointers | 13 | 17% |
+| Database | 27 | 35% |
+| Two Pointers | 14 | 18% |
 | Binary Search | 11 | 14% |
 | Sorting | 10 | 13% |
-| String | 9 | 12% |
-| Hash Table | 8 | 11% |
-| Math | 5 | 7% |
-| Matrix | 5 | 7% |
+| String | 10 | 13% |
+| Hash Table | 9 | 12% |
+| Math | 5 | 6% |
+| Matrix | 5 | 6% |
 | Bit Manipulation | 4 | 5% |
 
 ## Topics
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 8 |
+| [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 5 |
@@ -80,11 +80,11 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 9 |
+| [String](Topics/string/) | 10 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Two Pointers](Topics/two-pointers/) | 14 |
 <!---LeetHub Summary End-->
