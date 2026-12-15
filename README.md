@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 79 | 46 | 29 | 4 |
+| 80 | 46 | 29 | 5 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
-| 2026-12-15 | 1 |
+| 2026-12-15 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 48% |
+| Array | 39 | 49% |
 | Database | 27 | 34% |
 | Two Pointers | 14 | 18% |
 | Binary Search | 12 | 15% |
@@ -49,8 +49,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 38 |
-| [Backtracking](Topics/backtracking/) | 1 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 39 |
+| [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
