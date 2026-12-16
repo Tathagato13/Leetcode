@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-15T16:10:13.761Z",
+  "updatedAt": "2026-12-16T14:38:23.650Z",
   "problems": [
+    {
+      "frontendId": "39",
+      "title": "Combination Sum",
+      "slug": "combination-sum",
+      "problemName": "0039-combination-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+      "folderPath": "0039-combination-sum/",
+      "readmePath": "0039-combination-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0039-combination-sum.cpp",
+          "path": "0039-combination-sum/0039-combination-sum.cpp",
+          "sha": "14410fab2eb6e10f6903b2548522dbff754b1f5a",
+          "lastSyncedAt": "2026-12-16T14:38:23.650Z"
+        }
+      ]
+    },
     {
       "frontendId": "51",
       "title": "N-Queens",
