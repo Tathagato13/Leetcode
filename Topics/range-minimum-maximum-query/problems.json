@@ -5,7 +5,7 @@
     "name": "Range Minimum/Maximum Query",
     "tagId": "122086"
   },
-  "updatedAt": "2026-12-16T15:50:47.523Z",
+  "updatedAt": "2026-12-16T15:53:49.140Z",
   "problems": [
     {
       "frontendId": "84",
@@ -43,7 +43,7 @@
           "filename": "0239-sliding-window-maximum.cpp",
           "path": "0239-sliding-window-maximum/0239-sliding-window-maximum.cpp",
           "sha": "df9aa715bdf52018ab7b9973c7032d547df81d86",
-          "lastSyncedAt": "2026-12-04T15:07:35.489Z"
+          "lastSyncedAt": "2026-12-16T15:53:49.140Z"
         }
       ]
     }
