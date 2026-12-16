@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-09T14:40:19.724Z",
+  "updatedAt": "2026-12-16T15:51:53.015Z",
   "problems": [
     {
       "frontendId": "11",
@@ -43,7 +43,7 @@
           "filename": "2064-minimized-maximum-of-products-distributed-to-any-store.cpp",
           "path": "2064-minimized-maximum-of-products-distributed-to-any-store/2064-minimized-maximum-of-products-distributed-to-any-store.cpp",
           "sha": "a8150a718dbd28fcbda57cdb4682b4451fbc2bd4",
-          "lastSyncedAt": "2026-12-09T14:40:19.724Z"
+          "lastSyncedAt": "2026-12-16T15:51:53.015Z"
         }
       ]
     }
