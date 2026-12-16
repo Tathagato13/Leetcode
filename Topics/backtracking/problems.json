@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T15:49:51.041Z",
+  "updatedAt": "2026-12-16T15:49:58.409Z",
   "problems": [
     {
       "frontendId": "39",
@@ -63,7 +63,7 @@
           "filename": "0051-n-queens.cpp",
           "path": "0051-n-queens/0051-n-queens.cpp",
           "sha": "c8ae806b594ec178f80b164dbc37b28dc21d2ff0",
-          "lastSyncedAt": "2026-12-15T16:10:13.761Z"
+          "lastSyncedAt": "2026-12-16T15:49:58.409Z"
         }
       ]
     },
