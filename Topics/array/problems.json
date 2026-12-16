@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T15:55:34.416Z",
+  "updatedAt": "2026-12-16T15:55:35.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0040-combination-sum-ii.cpp",
           "path": "0040-combination-sum-ii/0040-combination-sum-ii.cpp",
           "sha": "5c572f052cd700218dca670ec137397d910abe2d",
-          "lastSyncedAt": "2026-12-16T15:49:44.639Z"
+          "lastSyncedAt": "2026-12-16T15:55:35.074Z"
         }
       ]
     },
