@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-16T15:38:16.828Z",
+  "updatedAt": "2026-12-16T15:49:34.776Z",
   "problems": [
     {
       "frontendId": "39",
@@ -103,7 +103,7 @@
           "filename": "0131-palindrome-partitioning.cpp",
           "path": "0131-palindrome-partitioning/0131-palindrome-partitioning.cpp",
           "sha": "80afc8004b333360a84d60f58b004352c2d56678",
-          "lastSyncedAt": "2026-12-16T15:38:16.828Z"
+          "lastSyncedAt": "2026-12-16T15:49:34.776Z"
         }
       ]
     }
