@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-08T07:40:58.963Z",
+  "updatedAt": "2026-12-16T15:52:14.135Z",
   "problems": [
     {
       "frontendId": "50",
@@ -43,7 +43,7 @@
           "filename": "0509-fibonacci-number.cpp",
           "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
           "sha": "2256297c0c949cc0fa76ac60eadf8296f5278fc5",
-          "lastSyncedAt": "2026-12-08T07:40:58.963Z"
+          "lastSyncedAt": "2026-12-16T15:52:14.135Z"
         }
       ]
     }
