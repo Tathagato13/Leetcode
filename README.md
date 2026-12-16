@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 81 | 46 | 30 | 5 |
+| 83 | 46 | 32 | 5 |
 
 ## Activity
 
@@ -28,30 +28,30 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 2 |
-| 2026-12-16 | 1 |
+| 2026-12-16 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 49% |
+| Array | 41 | 49% |
 | Database | 27 | 33% |
 | Two Pointers | 14 | 17% |
-| Binary Search | 12 | 15% |
+| Binary Search | 12 | 14% |
+| String | 11 | 13% |
 | Sorting | 10 | 12% |
-| String | 10 | 12% |
 | Hash Table | 9 | 11% |
+| Backtracking | 5 | 6% |
 | Bit Manipulation | 5 | 6% |
 | Divide and Conquer | 5 | 6% |
-| Math | 5 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 40 |
-| [Backtracking](Topics/backtracking/) | 3 |
+| [Array](Topics/array/) | 41 |
+| [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -61,7 +61,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 9 |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
