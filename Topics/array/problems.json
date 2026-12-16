@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T15:50:17.645Z",
+  "updatedAt": "2026-12-16T15:50:24.996Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0004-median-of-two-sorted-arrays.cpp",
           "path": "0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.cpp",
           "sha": "302dd9f82ddd0f91ce57322baa38136fcaebc9d1",
-          "lastSyncedAt": "2026-12-14T16:02:37.611Z"
+          "lastSyncedAt": "2026-12-16T15:50:24.996Z"
         }
       ]
     },
