@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 46 | 32 | 5 |
+| 84 | 46 | 32 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 18 days | 18 days | 35 |
+| 19 days | 19 days | 36 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 3 |
 | 2026-12-04 | 2 |
 | 2026-12-05 | 3 |
 | 2026-12-06 | 2 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-15 | 2 |
 | 2026-12-16 | 3 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 41 | 49% |
-| Database | 27 | 33% |
+| Database | 27 | 32% |
 | Two Pointers | 14 | 17% |
 | Binary Search | 12 | 14% |
-| String | 11 | 13% |
+| String | 12 | 14% |
 | Sorting | 10 | 12% |
 | Hash Table | 9 | 11% |
 | Backtracking | 5 | 6% |
@@ -64,9 +64,11 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
+| [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 5 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -81,12 +83,15 @@ Contains topicwise list of solved problems.
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
+| [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 11 |
+| [String](Topics/string/) | 12 |
+| [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
