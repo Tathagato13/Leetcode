@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string-matching",
+    "name": "String Matching",
+    "tagId": "61052"
+  },
+  "updatedAt": "2026-12-17T14:29:41.022Z",
+  "problems": [
+    {
+      "frontendId": "1392",
+      "title": "Longest Happy Prefix",
+      "slug": "longest-happy-prefix",
+      "problemName": "1392-longest-happy-prefix",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-happy-prefix/",
+      "folderPath": "1392-longest-happy-prefix/",
+      "readmePath": "1392-longest-happy-prefix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1392-longest-happy-prefix.cpp",
+          "path": "1392-longest-happy-prefix/1392-longest-happy-prefix.cpp",
+          "sha": "599488e06649df80cdc7662331b448f9e639ac97",
+          "lastSyncedAt": "2026-12-17T14:29:41.022Z"
+        }
+      ]
+    }
+  ]
+}
