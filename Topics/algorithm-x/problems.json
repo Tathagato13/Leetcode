@@ -5,8 +5,28 @@
     "name": "Algorithm X",
     "tagId": "95488"
   },
-  "updatedAt": "2026-12-16T15:49:58.409Z",
+  "updatedAt": "2026-12-18T15:21:38.181Z",
   "problems": [
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "0037-sudoku-solver/",
+      "readmePath": "0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0037-sudoku-solver.cpp",
+          "path": "0037-sudoku-solver/0037-sudoku-solver.cpp",
+          "sha": "4d7f06b20bb45684306a9a3984c0582d34a712e6",
+          "lastSyncedAt": "2026-12-18T15:21:38.181Z"
+        }
+      ]
+    },
     {
       "frontendId": "51",
       "title": "N-Queens",
