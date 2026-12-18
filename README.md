@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 84 | 46 | 32 | 6 |
+| 85 | 46 | 32 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 19 days | 19 days | 36 |
+| 20 days | 20 days | 37 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 2 |
 | 2026-12-05 | 3 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
@@ -29,29 +28,30 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 2 |
 | 2026-12-16 | 3 |
 | 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 41 | 49% |
+| Array | 42 | 49% |
 | Database | 27 | 32% |
-| Two Pointers | 14 | 17% |
+| Two Pointers | 14 | 16% |
 | Binary Search | 12 | 14% |
 | String | 12 | 14% |
+| Hash Table | 10 | 12% |
 | Sorting | 10 | 12% |
-| Hash Table | 9 | 11% |
-| Backtracking | 5 | 6% |
+| Backtracking | 6 | 7% |
+| Matrix | 6 | 7% |
 | Bit Manipulation | 5 | 6% |
-| Divide and Conquer | 5 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 41 |
-| [Backtracking](Topics/backtracking/) | 5 |
+| [Algorithm X](Topics/algorithm-x/) | 2 |
+| [Array](Topics/array/) | 42 |
+| [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -59,18 +59,19 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
+| [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 5 |
-| [Matrix](Topics/matrix/) | 5 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
