@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T15:21:38.181Z",
+  "updatedAt": "2026-12-19T15:15:38.903Z",
   "problems": [
     {
       "frontendId": "1",
@@ -844,6 +844,26 @@
           "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
           "sha": "a35ed9a629892b6f8387c13b1fbc8684af83e57f",
           "lastSyncedAt": "2026-12-01T14:37:01.698Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2596",
+      "title": "Check Knight Tour Configuration",
+      "slug": "check-knight-tour-configuration",
+      "problemName": "2596-check-knight-tour-configuration",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-knight-tour-configuration/",
+      "folderPath": "2596-check-knight-tour-configuration/",
+      "readmePath": "2596-check-knight-tour-configuration/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2596-check-knight-tour-configuration.cpp",
+          "path": "2596-check-knight-tour-configuration/2596-check-knight-tour-configuration.cpp",
+          "sha": "9422fbca80361b6dbb96c1396133bbf8d7a0c676",
+          "lastSyncedAt": "2026-12-19T15:15:38.903Z"
         }
       ]
     }
