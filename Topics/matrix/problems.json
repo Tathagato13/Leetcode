@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-18T15:21:38.181Z",
+  "updatedAt": "2026-12-19T15:15:38.903Z",
   "problems": [
     {
       "frontendId": "37",
@@ -124,6 +124,26 @@
           "path": "1672-richest-customer-wealth/1672-richest-customer-wealth.cpp",
           "sha": "922d1a18394d2931aef79b980dca1320d5f8a354",
           "lastSyncedAt": "2026-12-01T14:37:15.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2596",
+      "title": "Check Knight Tour Configuration",
+      "slug": "check-knight-tour-configuration",
+      "problemName": "2596-check-knight-tour-configuration",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/check-knight-tour-configuration/",
+      "folderPath": "2596-check-knight-tour-configuration/",
+      "readmePath": "2596-check-knight-tour-configuration/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2596-check-knight-tour-configuration.cpp",
+          "path": "2596-check-knight-tour-configuration/2596-check-knight-tour-configuration.cpp",
+          "sha": "9422fbca80361b6dbb96c1396133bbf8d7a0c676",
+          "lastSyncedAt": "2026-12-19T15:15:38.903Z"
         }
       ]
     }
