@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "treap",
+    "name": "Treap",
+    "tagId": "83721"
+  },
+  "updatedAt": "2026-12-21T16:56:31.078Z",
+  "problems": [
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0493-reverse-pairs.cpp",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.cpp",
+          "sha": "034d0490e93e1d2df7c7ea788aaadaae95319bf2",
+          "lastSyncedAt": "2026-12-21T16:56:31.078Z"
+        }
+      ]
+    }
+  ]
+}
