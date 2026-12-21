@@ -5,8 +5,28 @@
     "name": "Merge Sort",
     "tagId": "61051"
   },
-  "updatedAt": "2026-12-16T15:51:01.198Z",
+  "updatedAt": "2026-12-21T16:56:31.078Z",
   "problems": [
+    {
+      "frontendId": "493",
+      "title": "Reverse Pairs",
+      "slug": "reverse-pairs",
+      "problemName": "0493-reverse-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-pairs/",
+      "folderPath": "0493-reverse-pairs/",
+      "readmePath": "0493-reverse-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0493-reverse-pairs.cpp",
+          "path": "0493-reverse-pairs/0493-reverse-pairs.cpp",
+          "sha": "034d0490e93e1d2df7c7ea788aaadaae95319bf2",
+          "lastSyncedAt": "2026-12-21T16:56:31.078Z"
+        }
+      ]
+    },
     {
       "frontendId": "912",
       "title": "Sort an Array",
