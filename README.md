@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 89 | 47 | 33 | 9 |
+| 90 | 48 | 33 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 23 days | 23 days | 40 |
+| 24 days | 24 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 2 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 2 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 51% |
+| Array | 45 | 50% |
 | Database | 27 | 30% |
-| Two Pointers | 14 | 16% |
-| Binary Search | 13 | 15% |
-| String | 13 | 15% |
+| Two Pointers | 15 | 17% |
+| Binary Search | 13 | 14% |
+| String | 13 | 14% |
 | Hash Table | 11 | 12% |
 | Sorting | 10 | 11% |
 | Matrix | 7 | 8% |
@@ -73,6 +73,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
+| [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 5 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -99,6 +100,6 @@ Contains topicwise list of solved problems.
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Treap](Topics/treap/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
