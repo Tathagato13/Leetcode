@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-19T15:15:38.903Z",
+  "updatedAt": "2026-12-24T15:25:06.213Z",
   "problems": [
+    {
+      "frontendId": "430",
+      "title": "Flatten a Multilevel Doubly Linked List",
+      "slug": "flatten-a-multilevel-doubly-linked-list",
+      "problemName": "0430-flatten-a-multilevel-doubly-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
+      "folderPath": "0430-flatten-a-multilevel-doubly-linked-list/",
+      "readmePath": "0430-flatten-a-multilevel-doubly-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0430-flatten-a-multilevel-doubly-linked-list.cpp",
+          "path": "0430-flatten-a-multilevel-doubly-linked-list/0430-flatten-a-multilevel-doubly-linked-list.cpp",
+          "sha": "5f2b6d8115cf1e106b0068b980da1f281039b1da",
+          "lastSyncedAt": "2026-12-24T15:25:06.213Z"
+        }
+      ]
+    },
     {
       "frontendId": "2596",
       "title": "Check Knight Tour Configuration",
