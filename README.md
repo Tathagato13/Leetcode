@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 96 | 51 | 36 | 9 |
+| 97 | 51 | 37 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 26 days | 26 days | 43 |
+| 27 days | 27 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 2 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 4 |
 | 2026-12-24 | 2 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 47% |
+| Array | 45 | 46% |
 | Database | 27 | 28% |
 | Two Pointers | 17 | 18% |
-| Binary Search | 13 | 14% |
-| Hash Table | 13 | 14% |
-| String | 13 | 14% |
+| Binary Search | 13 | 13% |
+| Hash Table | 13 | 13% |
+| String | 13 | 13% |
 | Sorting | 10 | 10% |
-| Linked List | 7 | 7% |
+| Linked List | 8 | 8% |
 | Matrix | 7 | 7% |
 | Backtracking | 6 | 6% |
 
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
-| [ordered-set](Topics/ordered-set/) | 0 |
+| [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 1 |
