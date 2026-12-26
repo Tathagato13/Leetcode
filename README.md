@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 98 | 51 | 38 | 9 |
+| 99 | 52 | 38 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 27 days | 27 days | 44 |
+| 28 days | 28 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 2 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 4 |
 | 2026-12-24 | 2 |
 | 2026-12-25 | 2 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 46% |
-| Database | 27 | 28% |
-| Two Pointers | 18 | 18% |
+| Array | 45 | 45% |
+| Database | 27 | 27% |
+| Two Pointers | 19 | 19% |
 | Binary Search | 13 | 13% |
 | Hash Table | 13 | 13% |
 | String | 13 | 13% |
+| Linked List | 10 | 10% |
 | Sorting | 10 | 10% |
-| Linked List | 9 | 9% |
 | Matrix | 7 | 7% |
 | Backtracking | 6 | 6% |
 
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -89,18 +89,18 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 5 |
+| [Recursion](Topics/recursion/) | 6 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 10 |
-| [Stack](Topics/stack/) | 3 |
+| [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Treap](Topics/treap/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 18 |
+| [Two Pointers](Topics/two-pointers/) | 19 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
