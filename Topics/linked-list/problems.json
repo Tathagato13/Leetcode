@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-27T15:50:04.114Z",
+  "updatedAt": "2026-12-27T16:28:07.208Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.cpp",
           "sha": "7241d8ead8bcea95f230d91f509251fdf2105e31",
           "lastSyncedAt": "2026-12-25T16:02:57.629Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "0138-copy-list-with-random-pointer/",
+      "readmePath": "0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0138-copy-list-with-random-pointer.cpp",
+          "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.cpp",
+          "sha": "1df05beb051179623b81823ba61af2fb3febd420",
+          "lastSyncedAt": "2026-12-27T16:28:07.208Z"
         }
       ]
     },
