@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 52 | 38 | 10 |
+| 101 | 52 | 39 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 2 |
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
@@ -37,10 +37,10 @@ Contains topicwise list of solved problems.
 | Array | 45 | 45% |
 | Database | 27 | 27% |
 | Two Pointers | 19 | 19% |
+| Hash Table | 14 | 14% |
 | Binary Search | 13 | 13% |
-| Hash Table | 13 | 13% |
 | String | 13 | 13% |
-| Linked List | 11 | 11% |
+| Linked List | 12 | 12% |
 | Sorting | 10 | 10% |
 | Matrix | 7 | 7% |
 | Recursion | 7 | 7% |
@@ -70,11 +70,11 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 13 |
+| [Hash Table](Topics/hash-table/) | 14 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 11 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
