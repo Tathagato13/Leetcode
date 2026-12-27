@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 99 | 52 | 38 | 9 |
+| 100 | 52 | 38 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 28 days | 28 days | 45 |
+| 29 days | 29 days | 46 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 2 |
 | 2026-12-16 | 3 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 2 |
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
@@ -40,10 +40,10 @@ Contains topicwise list of solved problems.
 | Binary Search | 13 | 13% |
 | Hash Table | 13 | 13% |
 | String | 13 | 13% |
-| Linked List | 10 | 10% |
+| Linked List | 11 | 11% |
 | Sorting | 10 | 10% |
 | Matrix | 7 | 7% |
-| Backtracking | 6 | 6% |
+| Recursion | 7 | 7% |
 
 ## Topics
 
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 10 |
+| [Linked List](Topics/linked-list/) | 11 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 6 |
+| [Recursion](Topics/recursion/) | 7 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
