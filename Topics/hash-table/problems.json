@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T16:22:56.752Z",
+  "updatedAt": "2026-12-27T16:28:07.208Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.cpp",
           "sha": "71adafffc2c6c16a069a78304e834563b175c8ae",
           "lastSyncedAt": "2026-12-20T14:21:00.536Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "0138-copy-list-with-random-pointer/",
+      "readmePath": "0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0138-copy-list-with-random-pointer.cpp",
+          "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.cpp",
+          "sha": "1df05beb051179623b81823ba61af2fb3febd420",
+          "lastSyncedAt": "2026-12-27T16:28:07.208Z"
         }
       ]
     },
