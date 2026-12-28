@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 102 | 53 | 39 | 10 |
+| 104 | 55 | 39 | 10 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 2 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 44% |
+| Array | 45 | 43% |
 | Database | 27 | 26% |
-| Two Pointers | 19 | 19% |
-| Hash Table | 14 | 14% |
+| Two Pointers | 19 | 18% |
+| Hash Table | 14 | 13% |
+| String | 14 | 13% |
 | Binary Search | 13 | 13% |
-| String | 13 | 13% |
 | Linked List | 12 | 12% |
 | Sorting | 10 | 10% |
 | Matrix | 7 | 7% |
@@ -56,6 +56,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 13 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
@@ -64,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
-| [Design](Topics/design/) | 1 |
+| [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -86,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
-| [Queue](Topics/queue/) | 2 |
+| [Queue](Topics/queue/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
@@ -96,8 +97,8 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 10 |
-| [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 13 |
+| [Stack](Topics/stack/) | 7 |
+| [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Treap](Topics/treap/) | 1 |
