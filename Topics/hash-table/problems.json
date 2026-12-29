@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-27T16:28:07.208Z",
+  "updatedAt": "2026-12-29T15:14:32.956Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "b54a5adfd3a1616102105a41b50a7d6915478440",
           "lastSyncedAt": "2026-12-16T15:53:17.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "0496-next-greater-element-i/",
+      "readmePath": "0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0496-next-greater-element-i.cpp",
+          "path": "0496-next-greater-element-i/0496-next-greater-element-i.cpp",
+          "sha": "3adb86c85ac1c8b7c509c29852da94edfcde66bf",
+          "lastSyncedAt": "2026-12-29T15:14:32.956Z"
         }
       ]
     },
