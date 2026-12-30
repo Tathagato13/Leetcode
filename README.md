@@ -61,7 +61,7 @@ Contains topicwise list of solved problems.
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
-| [counting-sort](Topics/counting-sort/) | 0 |
+| [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
