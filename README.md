@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 106 | 57 | 39 | 10 |
+| 107 | 58 | 39 | 10 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 2 |
 | 2026-12-28 | 3 |
 | 2026-12-29 | 1 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 43% |
+| Array | 47 | 44% |
 | Database | 27 | 25% |
 | Two Pointers | 19 | 18% |
 | Hash Table | 16 | 15% |
@@ -42,7 +42,7 @@ Contains topicwise list of solved problems.
 | Binary Search | 13 | 12% |
 | Linked List | 12 | 11% |
 | Sorting | 10 | 9% |
-| Stack | 8 | 8% |
+| Stack | 8 | 7% |
 | Matrix | 7 | 7% |
 
 ## Topics
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 46 |
+| [Array](Topics/array/) | 47 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -87,14 +87,14 @@ Contains topicwise list of solved problems.
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
-| [Queue](Topics/queue/) | 4 |
+| [Queue](Topics/queue/) | 5 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 3 |
+| [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 8 |
