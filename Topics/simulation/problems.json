@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-30T15:12:57.548Z",
+  "updatedAt": "2026-12-30T15:22:36.000Z",
   "problems": [
     {
       "frontendId": "54",
@@ -63,7 +63,7 @@
           "filename": "2073-time-needed-to-buy-tickets.cpp",
           "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.cpp",
           "sha": "d9608d45fb41d546cb674af5f69e59dac2983f9e",
-          "lastSyncedAt": "2026-12-30T15:12:57.548Z"
+          "lastSyncedAt": "2026-12-30T15:22:36.000Z"
         }
       ]
     },
