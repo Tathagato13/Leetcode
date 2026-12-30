@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T15:22:36.000Z",
+  "updatedAt": "2026-12-30T16:40:38.885Z",
   "problems": [
     {
       "frontendId": "1",
@@ -724,6 +724,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.cpp",
           "sha": "3adb86c85ac1c8b7c509c29852da94edfcde66bf",
           "lastSyncedAt": "2026-12-29T15:14:32.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "503",
+      "title": "Next Greater Element II",
+      "slug": "next-greater-element-ii",
+      "problemName": "0503-next-greater-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-ii/",
+      "folderPath": "0503-next-greater-element-ii/",
+      "readmePath": "0503-next-greater-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0503-next-greater-element-ii.cpp",
+          "path": "0503-next-greater-element-ii/0503-next-greater-element-ii.cpp",
+          "sha": "c8b4cebedbe47a8273f909b7ed06869130327bd6",
+          "lastSyncedAt": "2026-12-30T16:40:38.885Z"
         }
       ]
     },
