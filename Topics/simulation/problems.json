@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T15:15:38.903Z",
+  "updatedAt": "2026-12-30T15:09:00.558Z",
   "problems": [
     {
       "frontendId": "54",
@@ -44,6 +44,26 @@
           "path": "1910-remove-all-occurrences-of-a-substring/1910-remove-all-occurrences-of-a-substring.cpp",
           "sha": "0e013f2ead7f27c9131c957a1f666f435daebfb0",
           "lastSyncedAt": "2026-12-16T15:53:00.695Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2073",
+      "title": "Time Needed to Buy Tickets",
+      "slug": "time-needed-to-buy-tickets",
+      "problemName": "2073-time-needed-to-buy-tickets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/time-needed-to-buy-tickets/",
+      "folderPath": "2073-time-needed-to-buy-tickets/",
+      "readmePath": "2073-time-needed-to-buy-tickets/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2073-time-needed-to-buy-tickets.cpp",
+          "path": "2073-time-needed-to-buy-tickets/2073-time-needed-to-buy-tickets.cpp",
+          "sha": "d9608d45fb41d546cb674af5f69e59dac2983f9e",
+          "lastSyncedAt": "2026-12-30T15:09:00.558Z"
         }
       ]
     },
