@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T14:45:12.401Z",
+  "updatedAt": "2026-12-31T15:37:41.958Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp",
           "sha": "fb5c36e856a38ffbc3027686741a258d4cf80a12",
           "lastSyncedAt": "2026-12-23T16:22:56.752Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "problemName": "0146-lru-cache",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+      "folderPath": "0146-lru-cache/",
+      "readmePath": "0146-lru-cache/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0146-lru-cache.cpp",
+          "path": "0146-lru-cache/0146-lru-cache.cpp",
+          "sha": "5edb8c7c582951a95df88ea0ee3de044a986d413",
+          "lastSyncedAt": "2026-12-31T15:37:41.958Z"
         }
       ]
     },
