@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-28T13:54:27.085Z",
+  "updatedAt": "2026-12-31T15:37:41.958Z",
   "problems": [
+    {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "problemName": "0146-lru-cache",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+      "folderPath": "0146-lru-cache/",
+      "readmePath": "0146-lru-cache/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0146-lru-cache.cpp",
+          "path": "0146-lru-cache/0146-lru-cache.cpp",
+          "sha": "5edb8c7c582951a95df88ea0ee3de044a986d413",
+          "lastSyncedAt": "2026-12-31T15:37:41.958Z"
+        }
+      ]
+    },
     {
       "frontendId": "225",
       "title": "Implement Stack using Queues",
