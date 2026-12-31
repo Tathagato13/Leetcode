@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 108 | 58 | 40 | 10 |
+| 109 | 58 | 41 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 32 days | 32 days | 49 |
+| 33 days | 33 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
 | 2026-12-20 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 3 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
@@ -36,11 +36,11 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 48 | 44% |
 | Database | 27 | 25% |
-| Two Pointers | 19 | 18% |
-| Hash Table | 16 | 15% |
+| Two Pointers | 19 | 17% |
+| Hash Table | 17 | 16% |
 | String | 15 | 14% |
 | Binary Search | 13 | 12% |
-| Linked List | 12 | 11% |
+| Linked List | 13 | 12% |
 | Sorting | 10 | 9% |
 | Stack | 9 | 8% |
 | Matrix | 7 | 6% |
@@ -65,18 +65,18 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
-| [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
+| [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 12 |
+| [Linked List](Topics/linked-list/) | 13 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
