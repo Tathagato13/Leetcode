@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 109 | 58 | 41 | 10 |
+| 110 | 58 | 42 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 33 days | 33 days | 50 |
+| 34 days | 34 days | 51 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
 | 2026-12-19 | 2 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
@@ -37,12 +37,12 @@ Contains topicwise list of solved problems.
 | Array | 48 | 44% |
 | Database | 27 | 25% |
 | Two Pointers | 19 | 17% |
-| Hash Table | 17 | 16% |
+| Hash Table | 17 | 15% |
 | String | 15 | 14% |
 | Binary Search | 13 | 12% |
 | Linked List | 13 | 12% |
 | Sorting | 10 | 9% |
-| Stack | 9 | 8% |
+| Stack | 10 | 9% |
 | Matrix | 7 | 6% |
 
 ## Topics
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Database](Topics/database/) | 27 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
-| [Design](Topics/design/) | 3 |
+| [Design](Topics/design/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -97,7 +97,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 10 |
-| [Stack](Topics/stack/) | 9 |
+| [Stack](Topics/stack/) | 10 |
 | [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
