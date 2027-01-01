@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-16T15:51:53.015Z",
+  "updatedAt": "2027-01-01T15:03:51.752Z",
   "problems": [
     {
       "frontendId": "11",
@@ -24,6 +24,26 @@
           "path": "0011-container-with-most-water/0011-container-with-most-water.cpp",
           "sha": "34d0914192aa3f0a0a723e2aa69474708485276c",
           "lastSyncedAt": "2026-12-01T14:35:52.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "134",
+      "title": "Gas Station",
+      "slug": "gas-station",
+      "problemName": "0134-gas-station",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gas-station/",
+      "folderPath": "0134-gas-station/",
+      "readmePath": "0134-gas-station/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0134-gas-station.cpp",
+          "path": "0134-gas-station/0134-gas-station.cpp",
+          "sha": "4f39c560422a20e6accfa833291608aba23ab804",
+          "lastSyncedAt": "2027-01-01T15:03:51.752Z"
         }
       ]
     },
