@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-31T15:37:41.958Z",
+  "updatedAt": "2027-01-01T14:41:18.211Z",
   "problems": [
     {
       "frontendId": "146",
@@ -24,6 +24,26 @@
           "path": "0146-lru-cache/0146-lru-cache.cpp",
           "sha": "5edb8c7c582951a95df88ea0ee3de044a986d413",
           "lastSyncedAt": "2026-12-31T15:37:41.958Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0155-min-stack.cpp",
+          "path": "0155-min-stack/0155-min-stack.cpp",
+          "sha": "4a395751b3255b502901e1892a71b4bc5b38e705",
+          "lastSyncedAt": "2027-01-01T14:41:18.211Z"
         }
       ]
     },
