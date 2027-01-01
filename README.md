@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 58 | 42 | 10 |
+| 111 | 58 | 43 | 10 |
 
 ## Activity
 
@@ -28,14 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 1 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 48 | 44% |
-| Database | 27 | 25% |
+| Array | 49 | 44% |
+| Database | 27 | 24% |
 | Two Pointers | 19 | 17% |
 | Hash Table | 17 | 15% |
 | String | 15 | 14% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 48 |
+| [Array](Topics/array/) | 49 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
-| [Greedy](Topics/greedy/) | 2 |
+| [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
