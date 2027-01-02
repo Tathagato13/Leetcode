@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2027-01-01T14:41:18.211Z",
+  "updatedAt": "2027-01-02T15:14:57.813Z",
   "problems": [
     {
       "frontendId": "20",
@@ -184,6 +184,26 @@
           "path": "0503-next-greater-element-ii/0503-next-greater-element-ii.cpp",
           "sha": "c8b4cebedbe47a8273f909b7ed06869130327bd6",
           "lastSyncedAt": "2026-12-30T16:40:38.885Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0901-online-stock-span.cpp",
+          "path": "0901-online-stock-span/0901-online-stock-span.cpp",
+          "sha": "bcffc51666e12ffa71d9f104302f3cef1fb8e5fd",
+          "lastSyncedAt": "2027-01-02T15:14:57.813Z"
         }
       ]
     },
